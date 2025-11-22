@@ -23,26 +23,26 @@ public final class StudentRecord extends Fee {
     public void calculateAverageMarks() {
         double average = (getObtainedMarks() / getMaxMarks()) * 100;
         System.out.println("===== Student Record =====");
-        System.out.println("School: " + getSchoolName());
-        System.out.println("Address: " + getAddress());
-        System.out.println("Phone: " + getPhoneNumber());
-        System.out.println("Email: " + getEmail());
+        System.out.println("School: " + getSchoolName() +"26975");
+        System.out.println("Address: " + getAddress() +"26975");
+        System.out.println("Phone: " + getPhoneNumber() +"26975");
+        System.out.println("Email: " + getEmail() +"26975");
         System.out.println("--- Student Details ---");
         System.out.println("Name: " + getStudentName());
-        System.out.println("Roll Number: " + getRollNumber());
-        System.out.println("Grade: " + getGrade());
-        System.out.println("Contact: " + getContactNumber());
+        System.out.println("Roll Number: " + getRollNumber() +"26975");
+        System.out.println("Grade: " + getGrade() +"26975");
+        System.out.println("Contact: " + getContactNumber() +"26975");
         System.out.println("--- Exam & Course ---");
         System.out.println("Course: " + getCourseName() + " (" + getCourseCode() + ")");
-        System.out.println("Credit Hours: " + getCreditHours());
+        System.out.println("Credit Hours: " + getCreditHours() +"26975");
         System.out.println("Exam: " + getExamName() + " on " + getExamDate());
-        System.out.println("Max Marks: " + getMaxMarks());
-        System.out.println("Obtained Marks: " + getObtainedMarks());
-        System.out.println("Remarks: " + getRemarks());
+        System.out.println("Max Marks: " + getMaxMarks() +"26975");
+        System.out.println("Obtained Marks: " + getObtainedMarks() +"26975");
+        System.out.println("Remarks: " + getRemarks() +"26975");
         System.out.println("Average: " + average + "%");
         System.out.println("--- Fees ---");
-        System.out.println("Tuition Fee: " + getTuitionFee());
-        System.out.println("Exam Fee: " + getExamFee());
-        System.out.println("Total Fee: " + getTotalFee());
+        System.out.println("Tuition Fee: " + getTuitionFee() +"26975");
+        System.out.println("Exam Fee: " + getExamFee() +"26975");
+        System.out.println("Total Fee: " + getTotalFee() +"26975");
     }
 }

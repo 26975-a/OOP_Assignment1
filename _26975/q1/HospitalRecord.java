@@ -20,21 +20,21 @@ package _26975.q1;
 
     public void generateBill() {
         System.out.println("===== Hospital Record =====");
-        System.out.println("Hospital: " + getHospitalName());
-        System.out.println("Address: " + getAddress());
-        System.out.println("Phone: " + getPhoneNumber());
-        System.out.println("Email: " + getEmail());
+        System.out.println("Hospital: " + getHospitalName() + "26975");
+        System.out.println("Address: " + getAddress() + "26975");
+        System.out.println("Phone: " + getPhoneNumber() + "26975");
+        System.out.println("Email: " + getEmail() + "26975");
         System.out.println("--- Patient Details ---");
-        System.out.println("Name: " + getPatientName());
-        System.out.println("Age: " + getAge());
-        System.out.println("Gender: " + getGender());
-        System.out.println("Contact: " + getContactNumber());
+        System.out.println("Name: " + getPatientName() + "26975");
+        System.out.println("Age: " + getAge() + "26975");
+        System.out.println("Gender: " + getGender() + "26975");
+        System.out.println("Contact: " + getContactNumber() + "26975");
         System.out.println("--- Charges ---");
-        System.out.println("Room Charges: " + getRoomCharges());
-        System.out.println("Treatment Cost: " + getTreatmentCost());
-        System.out.println("Doctor Fee: " + getDoctorFee());
-        System.out.println("Medicine Cost: " + getMedicineCost());
-        System.out.println("Total Bill: " + getTotalBill());
+        System.out.println("Room Charges: " + getRoomCharges() + "26975");
+        System.out.println("Treatment Cost: " + getTreatmentCost() + "26975");
+        System.out.println("Doctor Fee: " + getDoctorFee() + "26975");
+        System.out.println("Medicine Cost: " + getMedicineCost() + "26975");
+        System.out.println("Total Bill: " + getTotalBill() + "26975");
     }
 }
 

@@ -64,5 +64,6 @@ public class Main {
         } catch (PayrollDataException e) {
             System.out.println("Error: " + e.getMessage());
         }
+        sc.close();
     }
 }

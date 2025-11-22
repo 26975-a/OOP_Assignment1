@@ -22,20 +22,20 @@ public final class PayrollRecord extends Salary {
 
     public void calculateNetSalary() {
         System.out.println("===== Payroll Record =====");
-        System.out.println("Company: " + getCompanyName());
-        System.out.println("Address: " + getAddress());
-        System.out.println("Phone: " + getPhoneNumber());
-        System.out.println("Email: " + getEmail());
+        System.out.println("Company: " + getCompanyName() + "26975");
+        System.out.println("Address: " + getAddress() + "26975");
+        System.out.println("Phone: " + getPhoneNumber() + "26975");
+        System.out.println("Email: " + getEmail() + "26975");
         System.out.println("--- Employee Details ---");
-        System.out.println("Name: " + getEmployeeName());
-        System.out.println("ID: " + getEmployeeId());
-        System.out.println("Designation: " + getDesignation());
-        System.out.println("Contact: " + getContactNumber());
+        System.out.println("Name: " + getEmployeeName() + "26975");
+        System.out.println("ID: " + getEmployeeId() + "26975");
+        System.out.println("Designation: " + getDesignation() + "26975");
+        System.out.println("Contact: " + getContactNumber() + "26975");
         System.out.println("--- Salary Details ---");
-        System.out.println("Basic Salary: " + getBasicSalary());
-        System.out.println("Allowances: " + getTotalAllowance());
-        System.out.println("Deductions: " + getTotalDeduction());
-        System.out.println("Gross Salary: " + getGrossSalary());
-        System.out.println("Net Salary: " + getNetSalary());
+        System.out.println("Basic Salary: " + getBasicSalary() + "26975");
+        System.out.println("Allowances: " + getTotalAllowance() + "26975");
+        System.out.println("Deductions: " + getTotalDeduction() + "26975");
+        System.out.println("Gross Salary: " + getGrossSalary() + "26975");
+        System.out.println("Net Salary: " + getNetSalary() + "26975");
     }
 }
